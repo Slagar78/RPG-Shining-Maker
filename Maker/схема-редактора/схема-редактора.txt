@@ -42,7 +42,8 @@ RPG-Shining-Maker/
 │   │       ├── Shared/
 │   │       │   ├── Interfaces/IEditor.cs
 │   │       │   ├── Converters/PortraitConverter.cs
-│   │       │   ├── Converters/MapspriteConverter.cs ← НОВОЕ (превью мапспрайтов; ConverterParameter = подпапка assets, дефолт "mapsprites"; файл/папка/имя с .png)
+│   │       │   ├── Converters/MapspriteConverter.cs (превью мапспрайтов; ConverterParameter = подпапка assets, дефолт "mapsprites"; файл/папка/имя с .png)
+│   │       │   │── Converters/SpellIconConverter.cs
 │   │       │   └── Audio/                          ← НОВОЕ (МУЗЫКА)
 │   │       │       ├── MusicPlayer.cs              (обертка NAudio + NAudio.Vorbis)
 │   │       │       └── MusicLibrary.cs             (сканер папки assets/sounds)
